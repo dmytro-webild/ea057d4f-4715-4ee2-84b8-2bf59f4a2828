@@ -19,7 +19,7 @@ export default function HomePage() {
     { name: "Accueil", id: "/" },
     { name: "Biens", id: "/biens" },
     { name: "Services", id: "/services" },
-    { name: "À Propos", id: "/about" },
+    { name: "À Propos", id: "/a-propos" },
     { name: "Contact", id: "#contact" },
   ];
 
@@ -42,7 +42,7 @@ export default function HomePage() {
             { name: "Accueil", id: "/" },
             { name: "Biens", id: "/biens" },
             { name: "Services", id: "/services" },
-            { name: "À Propos", id: "/about" },
+            { name: "À Propos", id: "/a-propos" },
             { name: "Contact", id: "#contact" },
           ]}
           brandName="Le Relais El Mouradia"
@@ -70,11 +70,10 @@ export default function HomePage() {
             { text: "Nous Contacter", href: "#contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg"
           imageAlt="Villa de luxe El Mouradia"
           mediaAnimation="slide-up"
           imagePosition="right"
-          useInvertedBackground={false}
         />
       </div>
 
@@ -82,11 +81,8 @@ export default function HomePage() {
         <TextSplitAbout
           title="Qui Sommes-Nous"
           description={[
-            "Le Relais El Mouradia est une agence immobilière de prestige fondée en 2022, basée au cœur du quartier exclusif d'El Mouradia à Alger. Nous nous spécialisons dans la commercialisation de biens d'exception : villas architecturales, appartements de standing, propriétés de prestige, et investissements immobiliers de haut niveau.",
-            "Notre mission est de servir une clientèle exigeante composée d'acquéreurs avisés et d'investisseurs avertis, en Algérie et dans la diaspora (France, Canada, Golfe). Nous maîtrisons les subtilités du marché immobilier algérien et comprenons les attentes des investisseurs internationaux. Chaque transaction est traitée avec le sérieux et l'élégance qu'elle mérite.",
-            "Nos valeurs fondamentales : Intégrité absolue, expertise reconnue, confidentialité totale, et engagement envers l'excellence dans chaque aspect de notre activité.",
-          ]}
-          buttons={[{ text: "En Savoir Plus", href: "/about" }]}
+            "Le Relais El Mouradia est une agence immobilière de prestige fondée en 2022, basée au cœur du quartier exclusif d'El Mouradia à Alger. Nous nous spécialisons dans la commercialisation de biens d'exception : villas architecturales, appartements de standing, propriétés de prestige, et investissements immobiliers de haut niveau.",            "Notre mission est de servir une clientèle exigeante composée d'acquéreurs avisés et d'investisseurs avertis, en Algérie et dans la diaspora (France, Canada, Golfe). Nous maîtrisons les subtilités du marché immobilier algérien et comprenons les attentes des investisseurs internationaux. Chaque transaction est traitée avec le sérieux et l'élégance qu'elle mérite.",            "Nos valeurs fondamentales : Intégrité absolue, expertise reconnue, confidentialité totale, et engagement envers l'excellence dans chaque aspect de notre activité."]}
+          buttons={[{ text: "En Savoir Plus", href: "/a-propos" }]}
           buttonAnimation="slide-up"
           showBorder={true}
           useInvertedBackground={false}
@@ -102,26 +98,11 @@ export default function HomePage() {
           tagAnimation="slide-up"
           products={[
             {
-              id: "1",
-              name: "Villa Contemporaine El Mouradia",
-              price: "250 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=1",
-              imageAlt: "Villa contemporaine à El Mouradia",
-            },
+              id: "1",              name: "Villa Contemporaine El Mouradia",              price: "250 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",              imageAlt: "Villa contemporaine à El Mouradia"},
             {
-              id: "2",
-              name: "Propriété avec Piscine - Hydra",
-              price: "180 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=1",
-              imageAlt: "Propriété avec piscine à Hydra",
-            },
+              id: "2",              name: "Propriété avec Piscine - Hydra",              price: "180 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",              imageAlt: "Propriété avec piscine à Hydra"},
             {
-              id: "3",
-              name: "Penthouse Standing - Alger Centre",
-              price: "95 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg?_wi=1",
-              imageAlt: "Penthouse au centre d'Alger",
-            },
+              id: "3",              name: "Penthouse Standing - Alger Centre",              price: "95 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg",              imageAlt: "Penthouse au centre d'Alger"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -141,32 +122,17 @@ export default function HomePage() {
           tagAnimation="slide-up"
           accordionItems={[
             {
-              id: "1",
-              title: "Achat de Propriétés",
-              content: "Notre équipe vous guide à travers chaque étape du processus d'achat. Nous maîtrisons les démarches légales, les négociations et les financement. Accès exclusif à notre portefeuille de propriétés sélectionnées avec rigueur.",
-            },
+              id: "1",              title: "Achat de Propriétés",              content: "Notre équipe vous guide à travers chaque étape du processus d'achat. Nous maîtrisons les démarches légales, les négociations et les financement. Accès exclusif à notre portefeuille de propriétés sélectionnées avec rigueur."},
             {
-              id: "2",
-              title: "Vente de Biens",
-              content: "Marketing haut de gamme, photographie professionnelle, visites qualifiées et négociation stratégique. Nous maximisons la valeur de votre propriété et assurons une transaction en toute confiance.",
-            },
+              id: "2",              title: "Vente de Biens",              content: "Marketing haut de gamme, photographie professionnelle, visites qualifiées et négociation stratégique. Nous maximisons la valeur de votre propriété et assurons une transaction en toute confiance."},
             {
-              id: "3",
-              title: "Location Long Terme",
-              content: "Locations résidentielles et commerciales pour les expatriés et investisseurs. Gestion complète du contrat de location, renseignements sur le locataire, et suivi administratif.",
-            },
+              id: "3",              title: "Location Long Terme",              content: "Locations résidentielles et commerciales pour les expatriés et investisseurs. Gestion complète du contrat de location, renseignements sur le locataire, et suivi administratif."},
             {
-              id: "4",
-              title: "Gestion Locative",
-              content: "Gestion intégrale de votre patrimoine immobilier : collecte des loyers, maintenance, déclarations fiscales, communication avec les locataires. Tranquillité d'esprit totale.",
-            },
+              id: "4",              title: "Gestion Locative",              content: "Gestion intégrale de votre patrimoine immobilier : collecte des loyers, maintenance, déclarations fiscales, communication avec les locataires. Tranquillité d'esprit totale."},
             {
-              id: "5",
-              title: "Conseil & Estimation",
-              content: "Expertise en évaluation de propriétés, conseils d'investissement, analyses de marché et stratégies patrimoniales. Nos consultants vous aident à prendre les meilleures décisions.",
-            },
+              id: "5",              title: "Conseil & Estimation",              content: "Expertise en évaluation de propriétés, conseils d'investissement, analyses de marché et stratégies patrimoniales. Nos consultants vous aident à prendre les meilleures décisions."},
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg"
           imageAlt="Consultation immobilière"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -185,21 +151,9 @@ export default function HomePage() {
           tagAnimation="slide-up"
           metrics={[
             {
-              id: "1",
-              value: "200+",
-              title: "Propriétés Gérées",
-              description: "Portefeuille exclusif de biens haut de gamme",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=2",
-              imageAlt: "Propriété gérée",
-            },
+              id: "1",              value: "200+",              title: "Propriétés Gérées",              description: "Portefeuille exclusif de biens haut de gamme",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",              imageAlt: "Propriété gérée"},
             {
-              id: "2",
-              value: "95%",
-              title: "Taux de Satisfaction",
-              description: "Clients satisfaits et fidèles à nos services",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=2",
-              imageAlt: "Satisfaction client",
-            },
+              id: "2",              value: "95%",              title: "Taux de Satisfaction",              description: "Clients satisfaits et fidèles à nos services",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",              imageAlt: "Satisfaction client"},
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -210,10 +164,10 @@ export default function HomePage() {
       <div id="testimonials" data-section="testimonials">
         <TestimonialCardTwelve
           testimonials={[
-            { id: "1", name: "Samir Benali", imageSrc: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg?_wi=1", imageAlt: "Samir Benali" },
-            { id: "2", name: "Fatima Mansouri", imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg?_wi=1", imageAlt: "Fatima Mansouri" },
-            { id: "3", name: "Khaled Hadjbrahim", imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg?_wi=1", imageAlt: "Khaled Hadjbrahim" },
-            { id: "4", name: "Leila Bouhadiba", imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-smiling-woman_93675-135489.jpg?_wi=1", imageAlt: "Leila Bouhadiba" },
+            { id: "1", name: "Samir Benali", imageSrc: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg", imageAlt: "Samir Benali" },
+            { id: "2", name: "Fatima Mansouri", imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg", imageAlt: "Fatima Mansouri" },
+            { id: "3", name: "Khaled Hadjbrahim", imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg", imageAlt: "Khaled Hadjbrahim" },
+            { id: "4", name: "Leila Bouhadiba", imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-smiling-woman_93675-135489.jpg", imageAlt: "Leila Bouhadiba" },
             { id: "5", name: "Mohamed Cherif", imageSrc: "http://img.b2bpic.net/free-photo/modern-office-person-face-worker_1157-3666.jpg", imageAlt: "Mohamed Cherif" },
             { id: "6", name: "Yasmine Boutaleb", imageSrc: "http://img.b2bpic.net/free-photo/close-up-businesswoman-posing-with-glasses_1149-93.jpg", imageAlt: "Yasmine Boutaleb" },
           ]}
@@ -234,38 +188,14 @@ export default function HomePage() {
           tagAnimation="slide-up"
           blogs={[
             {
-              id: "1",
-              category: ["Marché", "Tendances"],
-              title: "Tendances du Marché Immobilier Algérien 2025",
-              excerpt: "Analyse approfondie des évolutions du marché : prix, demande, opportunités d'investissement. Les facteurs qui définissent le secteur en 2025.",
-              imageSrc: "http://img.b2bpic.net/free-photo/business-report-graphs-charts-business-concept_1150-2253.jpg?_wi=1",
-              imageAlt: "Tendances marché",
-              authorName: "Dr. Karim Osman",
-              authorAvatar: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg",
-              date: "15 Janvier 2025",
-            },
+              id: "1",              category: ["Marché", "Tendances"],
+              title: "Tendances du Marché Immobilier Algérien 2025",              excerpt: "Analyse approfondie des évolutions du marché : prix, demande, opportunités d'investissement. Les facteurs qui définissent le secteur en 2025.",              imageSrc: "http://img.b2bpic.net/free-photo/business-report-graphs-charts-business-concept_1150-2253.jpg",              imageAlt: "Tendances marché",              authorName: "Dr. Karim Osman",              authorAvatar: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg",              date: "15 Janvier 2025"},
             {
-              id: "2",
-              category: ["Conseils", "Acheteurs"],
-              title: "Guide Complet de l'Acheteur : 10 Conseils Essentiels",
-              excerpt: "Tout ce que vous devez savoir avant d'acheter une propriété en Algérie. Checklist, points d'attention et stratégies pour faire le bon choix.",
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-real-estate-agent-presenting-house_23-2150225269.jpg?_wi=1",
-              imageAlt: "Guide acheteur",
-              authorName: "Mme Nadia Lakhdari",
-              authorAvatar: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg",
-              date: "8 Janvier 2025",
-            },
+              id: "2",              category: ["Conseils", "Acheteurs"],
+              title: "Guide Complet de l'Acheteur : 10 Conseils Essentiels",              excerpt: "Tout ce que vous devez savoir avant d'acheter une propriété en Algérie. Checklist, points d'attention et stratégies pour faire le bon choix.",              imageSrc: "http://img.b2bpic.net/free-photo/side-view-real-estate-agent-presenting-house_23-2150225269.jpg",              imageAlt: "Guide acheteur",              authorName: "Mme Nadia Lakhdari",              authorAvatar: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg",              date: "8 Janvier 2025"},
             {
-              id: "3",
-              category: ["Investissement", "ROI"],
-              title: "Investissement Immobilier : Maximiser Votre ROI",
-              excerpt: "Stratégies éprouvées pour optimiser vos retours sur investissement immobilier. Analyse des secteurs porteurs et des modèles de rentabilité.",
-              imageSrc: "http://img.b2bpic.net/free-photo/real-estate-housing-brokerage-concept_53876-123724.jpg?_wi=1",
-              imageAlt: "Investissement ROI",
-              authorName: "M. Rachid Bouvier",
-              authorAvatar: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg",
-              date: "25 Décembre 2024",
-            },
+              id: "3",              category: ["Investissement", "ROI"],
+              title: "Investissement Immobilier : Maximiser Votre ROI",              excerpt: "Stratégies éprouvées pour optimiser vos retours sur investissement immobilier. Analyse des secteurs porteurs et des modèles de rentabilité.",              imageSrc: "http://img.b2bpic.net/free-photo/real-estate-housing-brokerage-concept_53876-123724.jpg",              imageAlt: "Investissement ROI",              authorName: "M. Rachid Bouvier",              authorAvatar: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg",              date: "25 Décembre 2024"},
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -285,7 +215,7 @@ export default function HomePage() {
           tagAnimation="slide-up"
           background={{ variant: "plain" }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=3"
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
           imageAlt="Bureau Le Relais El Mouradia"
           mediaAnimation="slide-up"
           mediaPosition="right"
