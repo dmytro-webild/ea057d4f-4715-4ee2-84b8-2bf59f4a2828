@@ -70,7 +70,7 @@ export default function HomePage() {
             { text: "Nous Contacter", href: "#contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg?_wi=1"
           imageAlt="Villa de luxe El Mouradia"
           mediaAnimation="slide-up"
           imagePosition="right"
@@ -98,11 +98,11 @@ export default function HomePage() {
           tagAnimation="slide-up"
           products={[
             {
-              id: "1",              name: "Villa Contemporaine El Mouradia",              price: "250 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",              imageAlt: "Villa contemporaine à El Mouradia"},
+              id: "1",              name: "Villa Contemporaine El Mouradia",              price: "250 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=1",              imageAlt: "Villa contemporaine à El Mouradia"},
             {
-              id: "2",              name: "Propriété avec Piscine - Hydra",              price: "180 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",              imageAlt: "Propriété avec piscine à Hydra"},
+              id: "2",              name: "Propriété avec Piscine - Hydra",              price: "180 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=1",              imageAlt: "Propriété avec piscine à Hydra"},
             {
-              id: "3",              name: "Penthouse Standing - Alger Centre",              price: "95 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg",              imageAlt: "Penthouse au centre d'Alger"},
+              id: "3",              name: "Penthouse Standing - Alger Centre",              price: "95 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg?_wi=1",              imageAlt: "Penthouse au centre d'Alger"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -132,7 +132,7 @@ export default function HomePage() {
             {
               id: "5",              title: "Conseil & Estimation",              content: "Expertise en évaluation de propriétés, conseils d'investissement, analyses de marché et stratégies patrimoniales. Nos consultants vous aident à prendre les meilleures décisions."},
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg?_wi=1"
           imageAlt="Consultation immobilière"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -151,9 +151,9 @@ export default function HomePage() {
           tagAnimation="slide-up"
           metrics={[
             {
-              id: "1",              value: "200+",              title: "Propriétés Gérées",              description: "Portefeuille exclusif de biens haut de gamme",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",              imageAlt: "Propriété gérée"},
+              id: "1",              value: "200+",              title: "Propriétés Gérées",              description: "Portefeuille exclusif de biens haut de gamme",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=2",              imageAlt: "Propriété gérée"},
             {
-              id: "2",              value: "95%",              title: "Taux de Satisfaction",              description: "Clients satisfaits et fidèles à nos services",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",              imageAlt: "Satisfaction client"},
+              id: "2",              value: "95%",              title: "Taux de Satisfaction",              description: "Clients satisfaits et fidèles à nos services",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=2",              imageAlt: "Satisfaction client"},
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -215,7 +215,7 @@ export default function HomePage() {
           tagAnimation="slide-up"
           background={{ variant: "plain" }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=3"
           imageAlt="Bureau Le Relais El Mouradia"
           mediaAnimation="slide-up"
           mediaPosition="right"

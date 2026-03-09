@@ -72,7 +72,7 @@ export default function PropertyDetailPage() {
               id: "3",              title: "Localisation & Accès",              content:
                 "Adresse : El Mouradia, Alger. Accès direct aux restaurants et commerces haut de gamme. Proximité des écoles internationales. À 15 minutes de l'aéroport. Quartier sécurisé avec contrôle d'accès 24/7. Transport en commun à proximité."},
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=8"
           imageAlt="Détails de la propriété"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -93,7 +93,7 @@ export default function PropertyDetailPage() {
           tagAnimation="slide-up"
           background={{ variant: "plain" }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=9"
           imageAlt="Vue de la propriété"
           mediaAnimation="slide-up"
           mediaPosition="right"
