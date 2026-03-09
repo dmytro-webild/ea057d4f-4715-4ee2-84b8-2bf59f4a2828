@@ -97,7 +97,7 @@ export default function ServicesPage() {
               content: "Expertise en évaluation de propriétés, conseils d'investissement, analyses de marché et stratégies patrimoniales. Nos consultants vous aident à prendre les meilleures décisions. Nous analysons les tendances du marché pour vous proposer des opportunités d'investissement stratégiques.",
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg?_wi=2"
           imageAlt="Consultation immobilière"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -121,7 +121,7 @@ export default function ServicesPage() {
               id: "1",
               name: "Package Acheteur Premium",
               price: "À partir de 5%",
-              imageSrc: "http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg?_wi=3",
               imageAlt: "Service achat",
             },
             {
@@ -159,7 +159,7 @@ export default function ServicesPage() {
           tagAnimation="slide-up"
           background={{ variant: "plain" }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=7"
           imageAlt="Nos locaux"
           mediaAnimation="slide-up"
           mediaPosition="right"

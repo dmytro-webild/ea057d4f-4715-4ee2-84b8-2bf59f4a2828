@@ -70,7 +70,7 @@ export default function HomePage() {
             { text: "Nous Contacter", href: "#contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg?_wi=1"
           imageAlt="Villa de luxe El Mouradia"
           mediaAnimation="slide-up"
           imagePosition="right"
@@ -105,21 +105,21 @@ export default function HomePage() {
               id: "1",
               name: "Villa Contemporaine El Mouradia",
               price: "250 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=1",
               imageAlt: "Villa contemporaine à El Mouradia",
             },
             {
               id: "2",
               name: "Propriété avec Piscine - Hydra",
               price: "180 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=1",
               imageAlt: "Propriété avec piscine à Hydra",
             },
             {
               id: "3",
               name: "Penthouse Standing - Alger Centre",
               price: "95 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg?_wi=1",
               imageAlt: "Penthouse au centre d'Alger",
             },
           ]}
@@ -166,7 +166,7 @@ export default function HomePage() {
               content: "Expertise en évaluation de propriétés, conseils d'investissement, analyses de marché et stratégies patrimoniales. Nos consultants vous aident à prendre les meilleures décisions.",
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg?_wi=1"
           imageAlt="Consultation immobilière"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -189,7 +189,7 @@ export default function HomePage() {
               value: "200+",
               title: "Propriétés Gérées",
               description: "Portefeuille exclusif de biens haut de gamme",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=2",
               imageAlt: "Propriété gérée",
             },
             {
@@ -197,7 +197,7 @@ export default function HomePage() {
               value: "95%",
               title: "Taux de Satisfaction",
               description: "Clients satisfaits et fidèles à nos services",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=2",
               imageAlt: "Satisfaction client",
             },
           ]}
@@ -210,10 +210,10 @@ export default function HomePage() {
       <div id="testimonials" data-section="testimonials">
         <TestimonialCardTwelve
           testimonials={[
-            { id: "1", name: "Samir Benali", imageSrc: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg", imageAlt: "Samir Benali" },
-            { id: "2", name: "Fatima Mansouri", imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg", imageAlt: "Fatima Mansouri" },
-            { id: "3", name: "Khaled Hadjbrahim", imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg", imageAlt: "Khaled Hadjbrahim" },
-            { id: "4", name: "Leila Bouhadiba", imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-smiling-woman_93675-135489.jpg", imageAlt: "Leila Bouhadiba" },
+            { id: "1", name: "Samir Benali", imageSrc: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg?_wi=1", imageAlt: "Samir Benali" },
+            { id: "2", name: "Fatima Mansouri", imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg?_wi=1", imageAlt: "Fatima Mansouri" },
+            { id: "3", name: "Khaled Hadjbrahim", imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg?_wi=1", imageAlt: "Khaled Hadjbrahim" },
+            { id: "4", name: "Leila Bouhadiba", imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-smiling-woman_93675-135489.jpg?_wi=1", imageAlt: "Leila Bouhadiba" },
             { id: "5", name: "Mohamed Cherif", imageSrc: "http://img.b2bpic.net/free-photo/modern-office-person-face-worker_1157-3666.jpg", imageAlt: "Mohamed Cherif" },
             { id: "6", name: "Yasmine Boutaleb", imageSrc: "http://img.b2bpic.net/free-photo/close-up-businesswoman-posing-with-glasses_1149-93.jpg", imageAlt: "Yasmine Boutaleb" },
           ]}
@@ -238,7 +238,7 @@ export default function HomePage() {
               category: ["Marché", "Tendances"],
               title: "Tendances du Marché Immobilier Algérien 2025",
               excerpt: "Analyse approfondie des évolutions du marché : prix, demande, opportunités d'investissement. Les facteurs qui définissent le secteur en 2025.",
-              imageSrc: "http://img.b2bpic.net/free-photo/business-report-graphs-charts-business-concept_1150-2253.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/business-report-graphs-charts-business-concept_1150-2253.jpg?_wi=1",
               imageAlt: "Tendances marché",
               authorName: "Dr. Karim Osman",
               authorAvatar: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg",
@@ -249,7 +249,7 @@ export default function HomePage() {
               category: ["Conseils", "Acheteurs"],
               title: "Guide Complet de l'Acheteur : 10 Conseils Essentiels",
               excerpt: "Tout ce que vous devez savoir avant d'acheter une propriété en Algérie. Checklist, points d'attention et stratégies pour faire le bon choix.",
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-real-estate-agent-presenting-house_23-2150225269.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-real-estate-agent-presenting-house_23-2150225269.jpg?_wi=1",
               imageAlt: "Guide acheteur",
               authorName: "Mme Nadia Lakhdari",
               authorAvatar: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg",
@@ -260,7 +260,7 @@ export default function HomePage() {
               category: ["Investissement", "ROI"],
               title: "Investissement Immobilier : Maximiser Votre ROI",
               excerpt: "Stratégies éprouvées pour optimiser vos retours sur investissement immobilier. Analyse des secteurs porteurs et des modèles de rentabilité.",
-              imageSrc: "http://img.b2bpic.net/free-photo/real-estate-housing-brokerage-concept_53876-123724.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/real-estate-housing-brokerage-concept_53876-123724.jpg?_wi=1",
               imageAlt: "Investissement ROI",
               authorName: "M. Rachid Bouvier",
               authorAvatar: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg",
@@ -285,7 +285,7 @@ export default function HomePage() {
           tagAnimation="slide-up"
           background={{ variant: "plain" }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=3"
           imageAlt="Bureau Le Relais El Mouradia"
           mediaAnimation="slide-up"
           mediaPosition="right"

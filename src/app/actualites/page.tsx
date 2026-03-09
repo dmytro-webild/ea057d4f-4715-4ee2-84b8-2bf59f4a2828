@@ -47,7 +47,7 @@ export default function BlogPage() {
               excerpt:
                 "Analyse approfondie des évolutions du marché : prix, demande, opportunités d'investissement. Les facteurs qui définissent le secteur en 2025.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/business-report-graphs-charts-business-concept_1150-2253.jpg",
+                "http://img.b2bpic.net/free-photo/business-report-graphs-charts-business-concept_1150-2253.jpg?_wi=2",
               imageAlt: "Analyse des tendances du marché",
               authorName: "Dr. Karim Osman",
               authorAvatar:
@@ -61,7 +61,7 @@ export default function BlogPage() {
               excerpt:
                 "Tout ce que vous devez savoir avant d'acheter une propriété en Algérie. Checklist, points d'attention et stratégies pour faire le bon choix.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/side-view-real-estate-agent-presenting-house_23-2150225269.jpg",
+                "http://img.b2bpic.net/free-photo/side-view-real-estate-agent-presenting-house_23-2150225269.jpg?_wi=2",
               imageAlt: "Guide de l'acheteur immobilier",
               authorName: "Mme Nadia Lakhdari",
               authorAvatar:
@@ -75,7 +75,7 @@ export default function BlogPage() {
               excerpt:
                 "Stratégies éprouvées pour optimiser vos retours sur investissement immobilier. Analyse des secteurs porteurs et des modèles de rentabilité.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/real-estate-housing-brokerage-concept_53876-123724.jpg",
+                "http://img.b2bpic.net/free-photo/real-estate-housing-brokerage-concept_53876-123724.jpg?_wi=2",
               imageAlt: "Stratégie d'investissement immobilier",
               authorName: "M. Rachid Bouvier",
               authorAvatar:

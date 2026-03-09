@@ -82,7 +82,7 @@ export default function PropertyDetailPage() {
             { text: "Retour aux Biens", href: "/biens" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg?_wi=3"
           imageAlt="Détail de la propriété"
           mediaAnimation="slide-up"
           imagePosition="right"
@@ -98,7 +98,7 @@ export default function PropertyDetailPage() {
               value: "2022",
               title: "Construction",
               description: "Architecte renommé international",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=6",
               imageAlt: "Intérieur moderne",
             },
             {
@@ -106,7 +106,7 @@ export default function PropertyDetailPage() {
               value: "A+",
               title: "Efficacité Énergétique",
               description: "Certification écologique certifiée",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=5",
               imageAlt: "Extérieur du bien",
             },
           ]}
@@ -124,10 +124,10 @@ export default function PropertyDetailPage() {
       <div id="property-testimonials" data-section="property-testimonials">
         <TestimonialCardTwelve
           testimonials={[
-            { id: "1", name: "Samir Benali", imageSrc: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg" },
-            { id: "2", name: "Fatima Mansouri", imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg" },
-            { id: "3", name: "Khaled Hadjbrahim", imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg" },
-            { id: "4", name: "Leila Bouhadiba", imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-smiling-woman_93675-135489.jpg" },
+            { id: "1", name: "Samir Benali", imageSrc: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg?_wi=2" },
+            { id: "2", name: "Fatima Mansouri", imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg?_wi=2" },
+            { id: "3", name: "Khaled Hadjbrahim", imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg?_wi=2" },
+            { id: "4", name: "Leila Bouhadiba", imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-smiling-woman_93675-135489.jpg?_wi=2" },
           ]}
           cardTitle="Nos clients sont satisfaits de leurs acquisitions. Découvrez leurs témoignages et leur confiance envers nos services."
           cardTag="Clients Satisfaits"

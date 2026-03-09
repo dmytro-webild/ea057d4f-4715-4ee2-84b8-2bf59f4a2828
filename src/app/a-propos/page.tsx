@@ -99,7 +99,7 @@ export default function AboutPage() {
                 "Expertise en évaluation de propriétés, conseils d'investissement, analyses de marché et stratégies patrimoniales. Nos consultants vous aident à prendre les meilleures décisions.",
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/mature-professional-explaining-agreement-details-young-customers_74855-10269.jpg?_wi=4"
           imageAlt="Consultation immobilière"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -123,7 +123,7 @@ export default function AboutPage() {
               title: "Propriétés Gérées",
               description: "Portefeuille exclusif de biens haut de gamme",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",
+                "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=8",
               imageAlt: "Propriété de prestige",
             },
             {
@@ -132,7 +132,7 @@ export default function AboutPage() {
               title: "Taux de Satisfaction",
               description: "Clients satisfaits et fidèles à nos services",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",
+                "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=6",
               imageAlt: "Client satisfait",
             },
           ]}
