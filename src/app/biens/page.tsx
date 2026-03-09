@@ -28,7 +28,7 @@ export default function PropertiesPage() {
             { name: "Accueil", id: "/" },
             { name: "Biens", id: "/biens" },
             { name: "Services", id: "/services" },
-            { name: "À Propos", id: "/about" },
+            { name: "À Propos", id: "/a-propos" },
             { name: "Contact", id: "#contact" },
           ]}
           brandName="Le Relais El Mouradia"
@@ -56,11 +56,10 @@ export default function PropertiesPage() {
             { text: "Demander une Visite", href: "#" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg?_wi=2"
+          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg"
           imageAlt="Portefeuille de propriétés"
           mediaAnimation="slide-up"
           imagePosition="right"
-          useInvertedBackground={false}
         />
       </div>
 
@@ -70,47 +69,17 @@ export default function PropertiesPage() {
           description="Une sélection exhaustive de propriétés triées par quartier, type et gamme de prix. Chaque bien a été soigneusement évalué et présenté par nos experts."
           products={[
             {
-              id: "1",
-              name: "Villa Contemporaine El Mouradia",
-              price: "250 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=4",
-              imageAlt: "Villa contemporaine",
-            },
+              id: "1",              name: "Villa Contemporaine El Mouradia",              price: "250 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",              imageAlt: "Villa contemporaine"},
             {
-              id: "2",
-              name: "Propriété avec Piscine - Hydra",
-              price: "180 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=3",
-              imageAlt: "Villa avec piscine",
-            },
+              id: "2",              name: "Propriété avec Piscine - Hydra",              price: "180 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",              imageAlt: "Villa avec piscine"},
             {
-              id: "3",
-              name: "Penthouse Standing - Alger Centre",
-              price: "95 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg?_wi=2",
-              imageAlt: "Penthouse luxe",
-            },
+              id: "3",              name: "Penthouse Standing - Alger Centre",              price: "95 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg",              imageAlt: "Penthouse luxe"},
             {
-              id: "4",
-              name: "Résidence de Prestige - Bab El Oued",
-              price: "175 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=5",
-              imageAlt: "Résidence prestige",
-            },
+              id: "4",              name: "Résidence de Prestige - Bab El Oued",              price: "175 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg",              imageAlt: "Résidence prestige"},
             {
-              id: "5",
-              name: "Villa Architecturale - Kouba",
-              price: "220 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=4",
-              imageAlt: "Villa architecturale",
-            },
+              id: "5",              name: "Villa Architecturale - Kouba",              price: "220 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg",              imageAlt: "Villa architecturale"},
             {
-              id: "6",
-              name: "Appartement Haut Standing - Centre",
-              price: "85 000 000 DZD",
-              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg?_wi=3",
-              imageAlt: "Appartement standing",
-            },
+              id: "6",              name: "Appartement Haut Standing - Centre",              price: "85 000 000 DZD",              imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118953.jpg",              imageAlt: "Appartement standing"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"

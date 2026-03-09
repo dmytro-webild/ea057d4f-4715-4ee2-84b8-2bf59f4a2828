@@ -1,44 +1,35 @@
 "use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
-import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
-import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
-import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
-import FooterCard from '@/components/sections/footer/FooterCard';
-import { Facebook, Instagram, Linkedin, Phone } from 'lucide-react';
-import Link from 'next/link';
+import NavbarStyleFullscreen from "@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen";
+import FeatureCardTwentyOne from "@/components/sections/feature/FeatureCardTwentyOne";
+import ContactSplit from "@/components/sections/contact/ContactSplit";
+import FooterCard from "@/components/sections/footer/FooterCard";
+import { Facebook, Instagram, Linkedin, Phone, Home, MapPin, Ruler } from "lucide-react";
+import Link from "next/link";
 
 export default function PropertyDetailPage() {
   const navItems = [
-    { name: "Accueil", id: "home" },
-    { name: "Biens", id: "properties" },
-    { name: "Services", id: "services" },
-    { name: "À Propos", id: "about" },
-    { name: "Contact", id: "contact" },
+    { name: "Accueil", id: "/" },
+    { name: "Biens", id: "/biens" },
+    { name: "Services", id: "/services" },
+    { name: "À Propos", id: "/a-propos" },
+    { name: "Contact", id: "#contact" },
   ];
 
   const socialLinks = [
     {
       icon: Facebook,
-      href: "https://facebook.com/lerelaiselmouraadia",
-      ariaLabel: "Facebook",
-    },
+      href: "https://facebook.com/lerelaiselmouraadia",      ariaLabel: "Facebook"},
     {
       icon: Instagram,
-      href: "https://instagram.com/lerelaiselmouraadia",
-      ariaLabel: "Instagram",
-    },
+      href: "https://instagram.com/lerelaiselmouraadia",      ariaLabel: "Instagram"},
     {
       icon: Linkedin,
-      href: "https://linkedin.com/company/lerelaiselmouraadia",
-      ariaLabel: "LinkedIn",
-    },
+      href: "https://linkedin.com/company/lerelaiselmouraadia",      ariaLabel: "LinkedIn"},
     {
       icon: Phone,
-      href: "https://wa.me/213661234567",
-      ariaLabel: "WhatsApp",
-    },
+      href: "https://wa.me/213661234567",      ariaLabel: "WhatsApp"},
   ];
 
   return (
@@ -63,77 +54,52 @@ export default function PropertyDetailPage() {
         />
       </div>
 
-      <div id="property-hero" data-section="property-hero">
-        <HeroSplitKpi
-          background={{ variant: "plain" }}
-          title="Détail de la Propriété"
-          description="Explorez les caractéristiques exceptionnelles de cette propriété de prestige. Une sélection exclusive de biens haut de gamme à Alger, conçue pour les acquéreurs et investisseurs les plus exigeants."
-          enableKpiAnimation={true}
-          kpis={[
-            { value: "350 m²", label: "Surface" },
-            { value: "4 Ch", label: "Chambres" },
-            { value: "250M DZD", label: "Prix" },
-          ]}
-          tag="Bien Exclusif"
-          tagIcon="Sparkles"
+      <div id="property-details" data-section="property-details">
+        <FeatureCardTwentyOne
+          title="Détails de la Propriété"
+          description="Explorez les caractéristiques complètes et les spécifications détaillées de cette propriété d'exception."
+          tag="Détails Complets"
+          tagIcon={Home}
           tagAnimation="slide-up"
+          accordionItems={[
+            {
+              id: "1",              title: "Description Générale",              content:
+                "Villa de prestige située au cœur d'El Mouradia, offrant une architecture contemporaine exceptionnelle combinée à des finitions de luxe. Cette propriété incarne l'élégance et le confort moderne avec une attention particulière aux détails et à la qualité des matériaux utilisés."},
+            {
+              id: "2",              title: "Caractéristiques Principales",              content:
+                "Superficie : 450m². Piscine privée avec chauffage. Garage souterrain. Jardin aménagé. Terrasses vue panoramique. Ascenseur privé. Système domotique intégré. Climatisation centralisée. Cuisine équipée haut de gamme."},
+            {
+              id: "3",              title: "Localisation & Accès",              content:
+                "Adresse : El Mouradia, Alger. Accès direct aux restaurants et commerces haut de gamme. Proximité des écoles internationales. À 15 minutes de l'aéroport. Quartier sécurisé avec contrôle d'accès 24/7. Transport en commun à proximité."},
+          ]}
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
+          imageAlt="Détails de la propriété"
+          mediaAnimation="slide-up"
+          useInvertedBackground={false}
+          mediaPosition="left"
           buttons={[
-            { text: "Demander une Visite", href: "#contact" },
-            { text: "Retour aux Biens", href: "/biens" },
+            { text: "Nous Contacter", href: "#contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/empty-stone-stairway_1339-6118.jpg?_wi=3"
-          imageAlt="Détail de la propriété"
-          mediaAnimation="slide-up"
-          imagePosition="right"
-          useInvertedBackground={false}
         />
       </div>
 
-      <div id="property-metrics" data-section="property-metrics">
-        <MetricCardEleven
-          metrics={[
-            {
-              id: "1",
-              value: "2022",
-              title: "Construction",
-              description: "Architecte renommé international",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg?_wi=6",
-              imageAlt: "Intérieur moderne",
-            },
-            {
-              id: "2",
-              value: "A+",
-              title: "Efficacité Énergétique",
-              description: "Certification écologique certifiée",
-              imageSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-stylish-european-woman-pink-fashion-suit-outside-villa_343596-2153.jpg?_wi=5",
-              imageAlt: "Extérieur du bien",
-            },
-          ]}
-          animationType="slide-up"
-          title="Caractéristiques Principales"
-          description="Découvrez les points forts et les caractéristiques uniques qui font de cette propriété un investissement d'exception."
-          tag="Avantages"
-          tagIcon="Award"
+      <div id="property-contact" data-section="property-contact">
+        <ContactSplit
+          tag="Intéressé par cette Propriété"
+          title="Obtenez Plus d'Informations"
+          description="Contactez nos agents pour visiter cette propriété ou pour obtenir des informations détaillées et un dossier complet."
+          tagIcon={MapPin}
           tagAnimation="slide-up"
-          textboxLayout="default"
+          background={{ variant: "plain" }}
           useInvertedBackground={false}
-        />
-      </div>
-
-      <div id="property-testimonials" data-section="property-testimonials">
-        <TestimonialCardTwelve
-          testimonials={[
-            { id: "1", name: "Samir Benali", imageSrc: "http://img.b2bpic.net/free-photo/confused-senior-businessman-wearing-suit_1262-3747.jpg?_wi=2" },
-            { id: "2", name: "Fatima Mansouri", imageSrc: "http://img.b2bpic.net/free-photo/horizontal-portrait-beautiful-fashionable-teenage-girl-with-fair-hair_176532-8114.jpg?_wi=2" },
-            { id: "3", name: "Khaled Hadjbrahim", imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-with-arms-crossed_1262-1790.jpg?_wi=2" },
-            { id: "4", name: "Leila Bouhadiba", imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-smiling-woman_93675-135489.jpg?_wi=2" },
-          ]}
-          cardTitle="Nos clients sont satisfaits de leurs acquisitions. Découvrez leurs témoignages et leur confiance envers nos services."
-          cardTag="Clients Satisfaits"
-          cardTagIcon="Heart"
-          cardAnimation="slide-up"
-          useInvertedBackground={false}
+          imageSrc="http://img.b2bpic.net/free-photo/beautiful-contemporary-modern-design-apartment-with-natural-light-fron-bir-window-white-curtain_609648-70.jpg"
+          imageAlt="Vue de la propriété"
+          mediaAnimation="slide-up"
+          mediaPosition="right"
+          inputPlaceholder="Votre adresse email"
+          buttonText="Soumettre"
+          termsText="Nous respectons votre confidentialité. Vos données ne seront jamais partagées."
         />
       </div>
 
